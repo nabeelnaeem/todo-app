@@ -1,5 +1,3 @@
-import React from 'react'
-
 export default function TodoHeader() {
   return (
     <div className="text-white text-center flex flex-row items-center gap-3 px-4">
